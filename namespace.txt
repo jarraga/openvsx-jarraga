@@ -1,0 +1,2 @@
+I am the owner of the Open VSX namespace: jarraga
+GitHub: https://github.com/jarraga
